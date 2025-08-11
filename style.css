@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Honk&family=Outfit:wght@100..900&display=swap");
+
+body {
+	max-width: 100vw;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.outfit {
+	font-family: "Outfit", serif;
+	font-weight: 400;
+	font-style: normal;
+}
+
+.futuro {
+	font-family: "Honk", system-ui;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+	font-variation-settings: "MORF" 15, "SHLN" 50;
+}
+
+header {
+	background-color: black;
+	padding: 34px 240px;
+	color: white;
+	font-size: large;
+	display: flex;
+	flex-direction: row;
+	gap: 5em;
+	justify-content: center;
+	align-items: center;
+}
+
+.pronatec {
+	flex-grow: 1;
+	display: flex;
+}
+
+.divisao-logo {
+	width: 50%;
+	flex-grow: 1;
+	background-color: black;
+}
+
+.divisao-logo > img {
+	height: 100%;
+}
+
+.divisao-principal {
+	width: 50%;
+	position: relative;
+}
+
+.agaum {
+	font-size: 5em;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-85%, -50%);
+}
+
+.sobre {
+	font-size: 3em;
+}
+
+.pera {
+	font-size: 1em;
+}
+
+.tinta {
+	font-size: 5em;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-102%, -50%);
+}
+
+.vrido {
+	font-size: 5em;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-102%, -50%);
+}
+.divisor-papel {
+	position: absolute;
+	right: 100%;
+	height: 100%;
+	width: 40px;
+	z-index: 1;
+}
+.divisao-principal > div {
+	padding: 1em;
+	z-index: 5;
+	/* background-color: red; */
+}
