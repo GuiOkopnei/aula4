@@ -96,3 +96,52 @@ header {
 	z-index: 5;
 	/* background-color: red; */
 }
+
+.container-piazes {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	position: relative;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+
+.container-piazes > div > p {
+	text-align: center;
+	font-weight: bold;
+}
+
+.gui {
+	display: flex;
+	flex-direction: column;
+}
+
+.piazes img {
+	border-radius: 50%;
+	padding: 5px;
+	width: 150px;
+	border: 30px;
+}
+
+.daniel {
+	display: flex;
+	align-content: center;
+}
+
+.botao {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+button {
+	background-color: rgb(11, 148, 80);
+}
+
+@media (max-width: 320px) {
+	header {
+		display: flex;
+		flex-direction: column;
+	}
+}
