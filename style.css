@@ -5,6 +5,8 @@ body {
 	min-height: 100vh;
 	display: flex;
 	flex-direction: column;
+
+	overflow-x: hidden;
 }
 
 .outfit {
@@ -102,7 +104,6 @@ header {
 	flex-direction: row;
 	flex-wrap: wrap;
 	position: relative;
-	flex-direction: row;
 	justify-content: center;
 	align-items: center;
 }
@@ -110,6 +111,10 @@ header {
 .container-piazes > div > p {
 	text-align: center;
 	font-weight: bold;
+}
+
+.container-piazes > div > img {
+	aspect-ratio: 1/1;
 }
 
 .gui {
@@ -144,8 +149,17 @@ button {
 button:hover {
 	background-color: rgb(17, 77, 49);
 }
+.divisor-papel-mobile {
+	background-color: black;
+	display: none;
+}
 
 @media (max-width: 600px) {
+	.divisor-papel-mobile {
+		background-color: black;
+		display: block;
+	}
+
 	header {
 		display: flex;
 		flex-direction: column;
